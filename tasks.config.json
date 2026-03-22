@@ -1,0 +1,21 @@
+{
+  "components-directory-path": "src/components",
+  "server-config": {
+    "server": "https://ccih1oht.pegace.net/prweb",
+    "user": "Author@Gym",
+    "password": "Rules@123",
+    "rulesetName": "MyOrg",
+    "rulesetVersion": "01-01-02",
+    "sourceOfComponents": "Server",
+    "devBuild": false,
+    "clientId": "12782580023870311851",
+    "clientSecret": "1EE5D518F57FEB7A8D140BE461C3587C"
+  },
+  "component": {
+    "library": "HijriLibrary",
+    "type": "",
+    "subtype": "",
+    "description": "",
+    "icon": ""
+  }
+}
